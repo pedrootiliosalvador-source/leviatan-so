@@ -37,6 +37,17 @@
         h1 { font-size: clamp(2.2rem, 8vw, 3rem); letter-spacing: -0.03em; margin-bottom: 1rem; }
         h1 span { color: var(--accent); }
         header p { max-width: 650px; margin: 0 auto 2rem; color: var(--muted); font-size: 1.15rem; }
+        .hero-image {
+            display: block;
+            width: 100%;
+            max-width: 1100px;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            margin: 0 auto 2rem;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 16px;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+        }
         .buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
         .btn {
             display: inline-block;
@@ -81,6 +92,7 @@
         <div class="badge">Pre-release · Versión 1.0 · Debian 12 Bookworm · i386</div>
         <h1>Leviatán<span>_OS</span></h1>
         <p>Una distribución Linux Live personalizada de 32 bits, pensada para equipos de recursos limitados y con una estética Tornasol / Iridescente.</p>
+        <img class="hero-image" src="assets/leviatan-banner.jpg" alt="Un leviatán luminoso bajo el mar, entre ruinas y haces de luz.">
         <div class="buttons">
             <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso" class="btn btn-primary">Descargar ISO (i386)</a>
             <a href="https://github.com/pedrootiliosalvador-source/leviatan-so" class="btn btn-secondary">Ver el proyecto en GitHub</a>
