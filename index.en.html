@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover and download Leviatan OS, a Debian 12-based Linux Live distribution for i386 computers.">
+    <meta name="theme-color" content="#0b0f19">
+    <link rel="alternate" hreflang="es" href="./index.html">
+    <title>Leviatan OS — Linux Live for i386</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #0b0f19;
+            --card: #131b2e;
+            --accent: #00d4ff;
+            --accent-hover: #00a8cc;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; }
+        header {
+            text-align: center;
+            padding: 5rem 1.5rem 4rem;
+            background: radial-gradient(circle at top, #172544 0%, var(--bg) 70%);
+        }
+        .language-switch { display: flex; justify-content: center; gap: 1rem; margin-bottom: 1.5rem; }
+        .language-switch a { color: var(--text); text-decoration: none; padding: 0.35rem 0.7rem; border-radius: 6px; }
+        .language-switch a[aria-current="page"] { color: var(--accent); border: 1px solid rgba(0, 212, 255, 0.4); }
+        .language-switch a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+        .badge {
+            display: inline-block;
+            background: rgba(0, 212, 255, 0.15);
+            color: var(--accent);
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+        h1 { font-size: clamp(2.2rem, 8vw, 3rem); letter-spacing: -0.03em; margin-bottom: 1rem; }
+        h1 span { color: var(--accent); }
+        header p { max-width: 650px; margin: 0 auto 2rem; color: var(--muted); font-size: 1.15rem; }
+        .hero-image {
+            display: block;
+            width: 100%;
+            max-width: 1100px;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            margin: 0 auto 2rem;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 16px;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+        }
+        .buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            display: inline-block;
+            padding: 0.85rem 1.8rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+        .btn:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+        .btn-primary { background: var(--accent); color: #050811; }
+        .btn-primary:hover { background: var(--accent-hover); }
+        .btn-secondary { background: var(--card); color: var(--text); border: 1px solid #263354; }
+        .btn-secondary:hover { border-color: var(--accent); }
+        .container { max-width: 1000px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.5rem; margin-top: 2rem; }
+        .card {
+            background: var(--card);
+            padding: 1.8rem;
+            border-radius: 12px;
+            border: 1px solid #1e293b;
+        }
+        .card h2 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.2rem; }
+        .card p { color: var(--muted); font-size: 0.95rem; }
+        .info-box {
+            margin-top: 3rem;
+            background: var(--card);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+            overflow-wrap: anywhere;
+        }
+        .info-box p { margin: 0.8rem 0; }
+        .info-box a, footer a { color: var(--accent); }
+        .info-box a.btn-primary { color: #050811; }
+        code { background: #070a12; padding: 0.2rem 0.45rem; border-radius: 4px; color: var(--accent); }
+        footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.9rem; border-top: 1px solid #1e293b; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="language-switch" aria-label="Language">
+            <a href="./index.html" lang="es" hreflang="es">Español</a>
+            <a href="./index.en.html" lang="en" aria-current="page">English</a>
+        </nav>
+        <div class="badge">Pre-release · Version 1.0 · Debian 12 Bookworm · i386</div>
+        <h1>Leviatan<span>_OS</span></h1>
+        <p>A customized 32-bit Linux Live distribution for resource-limited computers, with an iridescent, color-shifting look.</p>
+        <img class="hero-image" src="assets/leviatan-banner.jpg" alt="A glowing sea leviathan beneath the ocean, among ruins and shafts of light.">
+        <div class="buttons">
+            <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso" class="btn btn-primary">Download ISO (i386)</a>
+            <a href="https://github.com/pedrootiliosalvador-source/leviatan-so" class="btn btn-secondary">View the project on GitHub</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            <section class="card">
+                <h2>Debian base</h2>
+                <p>Based on Debian 12 Bookworm, with the i386 architecture for 32-bit computers and compatible virtual machines.</p>
+            </section>
+            <section class="card">
+                <h2>Lightweight desktop</h2>
+                <p>Openbox, tint2, and pcmanfm provide a simple desktop environment with low resource usage.</p>
+            </section>
+            <section class="card">
+                <h2>Distinctive look</h2>
+                <p>Includes the Leviatan-Tornasol theme, custom wallpaper, and the Leviatan screensaver with xscreensaver as a fallback.</p>
+            </section>
+        </div>
+
+        <section class="info-box" aria-labelledby="about-heading">
+            <h2 id="about-heading">About the system</h2>
+            <p>Leviatan OS is a custom Live distribution that boots from a hybrid ISO image. The root filesystem is distributed as an xz-compressed SquashFS image.</p>
+            <p><strong>Desktop:</strong> Openbox · tint2 · pcmanfm<br>
+               <strong>Boot:</strong> ISOLINUX · <strong>Compression:</strong> SquashFS / xz</p>
+        </section>
+
+        <section id="download" class="info-box" aria-labelledby="release-heading">
+            <h2 id="release-heading">Download Leviatan OS i386 v1.0</h2>
+            <p><strong>Codename:</strong> <code>POSM_LEVIATAN</code> &nbsp;|&nbsp; <strong>Architecture:</strong> <code>i386 (32-bit)</code> &nbsp;|&nbsp; <strong>Base:</strong> <code>Debian 12 Bookworm</code></p>
+            <p>This release is a <strong>pre-release</strong>; please test it and confirm your hardware is compatible before using it. The ISO image is approximately 462 MiB.</p>
+            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso">Download leviatan-i386.iso</a></p>
+            <p>You can also download the <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso.sha256">SHA-256 checksum file</a>. Save both files in the same folder and verify the ISO before writing or booting it:</p>
+            <p><code>sha256sum -c leviatan-i386.iso.sha256</code></p>
+            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/tag/v1.0">Release notes and all release files</a></p>
+        </section>
+
+        <section class="info-box" aria-labelledby="community-heading">
+            <h2 id="community-heading">Creator and community</h2>
+            <p><strong>Created by:</strong> Pedro Otilio Salvador Méndez. Browse the source and documentation, or share suggestions and bug reports on GitHub.</p>
+            <p><strong>License:</strong> <a href="./LICENSE">Apache License 2.0</a>. Third-party components remain under their respective licenses.</p>
+            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so">Project repository</a> · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/issues">Suggestions and bug reports</a></p>
+        </section>
+
+        <section class="info-box" aria-labelledby="sponsors-heading">
+            <h2 id="sponsors-heading">Sponsor Leviatan OS</h2>
+            <p>Your sponsorship helps maintain the project and make it even better. Thank you for supporting free software!</p>
+            <p><a class="btn btn-primary" href="https://github.com/sponsors/pedrootiliosalvador-source">Sponsor on GitHub Sponsors</a></p>
+        </section>
+    </main>
+
+    <footer>
+        Leviatan OS · Created by Pedro Otilio Salvador Méndez · <a href="./LICENSE">Apache License 2.0</a> · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so">GitHub</a>
+    </footer>
+</body>
+</html>

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Conoce y descarga Leviatán OS, una distribución Linux Live basada en Debian 12 para equipos i386.">
     <meta name="theme-color" content="#0b0f19">
+    <link rel="alternate" hreflang="en" href="./index.en.html">
     <title>Leviatán OS — Linux Live para i386</title>
     <style>
         :root {
@@ -23,6 +24,10 @@
             padding: 5rem 1.5rem 4rem;
             background: radial-gradient(circle at top, #172544 0%, var(--bg) 70%);
         }
+        .language-switch { display: flex; justify-content: center; gap: 1rem; margin-bottom: 1.5rem; }
+        .language-switch a { color: var(--text); text-decoration: none; padding: 0.35rem 0.7rem; border-radius: 6px; }
+        .language-switch a[aria-current="page"] { color: var(--accent); border: 1px solid rgba(0, 212, 255, 0.4); }
+        .language-switch a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
         .badge {
             display: inline-block;
             background: rgba(0, 212, 255, 0.15);
@@ -82,6 +87,7 @@
         }
         .info-box p { margin: 0.8rem 0; }
         .info-box a, footer a { color: var(--accent); }
+        .info-box a.btn-primary { color: #050811; }
         .muted { color: var(--muted); }
         code { background: #070a12; padding: 0.2rem 0.45rem; border-radius: 4px; color: var(--accent); }
         footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.9rem; border-top: 1px solid #1e293b; }
@@ -89,6 +95,10 @@
 </head>
 <body>
     <header>
+        <nav class="language-switch" aria-label="Idioma">
+            <a href="./index.html" lang="es" aria-current="page">Español</a>
+            <a href="./index.en.html" lang="en" hreflang="en">English</a>
+        </nav>
         <div class="badge">Pre-release · Versión 1.0 · Debian 12 Bookworm · i386</div>
         <h1>Leviatán<span>_OS</span></h1>
         <p>Una distribución Linux Live personalizada de 32 bits, pensada para equipos de recursos limitados y con una estética Tornasol / Iridescente.</p>
@@ -133,14 +143,21 @@
         </section>
 
         <section class="info-box" aria-labelledby="community-heading">
-            <h2 id="community-heading">Proyecto y colaboración</h2>
-            <p>Leviatán OS es un proyecto de Pedro Otilio Salvador Méndez. Consulta el código y la documentación, o comparte sugerencias y reportes en GitHub.</p>
+            <h2 id="community-heading">Creador y colaboración</h2>
+            <p><strong>Creador:</strong> Pedro Otilio Salvador Méndez. Consulta el código y la documentación, o comparte sugerencias y reportes en GitHub.</p>
+            <p><strong>Licencia:</strong> <a href="./LICENSE">Apache License 2.0</a>. Los componentes de terceros conservan sus propias licencias.</p>
             <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so">Repositorio del proyecto</a> · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/issues">Sugerencias y reportes</a></p>
+        </section>
+
+        <section class="info-box" aria-labelledby="sponsors-heading">
+            <h2 id="sponsors-heading">Patrocina Leviatán OS</h2>
+            <p>Tu patrocinio ayuda a mantener el proyecto y a seguir mejorándolo. ¡Gracias por apoyar el software libre!</p>
+            <p><a class="btn btn-primary" href="https://github.com/sponsors/pedrootiliosalvador-source">Patrocinar en GitHub Sponsors</a></p>
         </section>
     </main>
 
     <footer>
-        Leviatán OS · Proyecto de Pedro Otilio Salvador Méndez · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so">GitHub</a>
+        Leviatán OS · Creado por Pedro Otilio Salvador Méndez · <a href="./LICENSE">Apache License 2.0</a> · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so">GitHub</a>
     </footer>
 </body>
 </html>
