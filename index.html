@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Leviatán OS: distribución Linux Live basada en Debian 12, para equipos de 32 bits y recursos limitados.">
+    <meta name="description" content="Conoce y descarga Leviatán OS, una distribución Linux Live basada en Debian 12 para equipos i386.">
     <meta name="theme-color" content="#0b0f19">
-    <title>Leviatán OS — Linux Live i386 basado en Debian</title>
+    <title>Leviatán OS — Linux Live para i386</title>
     <style>
         :root {
             color-scheme: dark;
@@ -36,7 +36,7 @@
         }
         h1 { font-size: clamp(2.2rem, 8vw, 3rem); letter-spacing: -0.03em; margin-bottom: 1rem; }
         h1 span { color: var(--accent); }
-        header p { max-width: 620px; margin: 0 auto 2rem; color: var(--muted); font-size: 1.15rem; }
+        header p { max-width: 650px; margin: 0 auto 2rem; color: var(--muted); font-size: 1.15rem; }
         .buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
         .btn {
             display: inline-block;
@@ -71,18 +71,19 @@
         }
         .info-box p { margin: 0.8rem 0; }
         .info-box a, footer a { color: var(--accent); }
+        .muted { color: var(--muted); }
         code { background: #070a12; padding: 0.2rem 0.45rem; border-radius: 4px; color: var(--accent); }
         footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.9rem; border-top: 1px solid #1e293b; }
     </style>
 </head>
 <body>
     <header>
-        <div class="badge">Versión 1.0 · Debian 12 Bookworm · i386 (32 bits)</div>
+        <div class="badge">Pre-release · Versión 1.0 · Debian 12 Bookworm · i386</div>
         <h1>Leviatán<span>_OS</span></h1>
-        <p>Una distribución Linux Live personalizada para equipos de recursos limitados, con un escritorio ligero y estética Tornasol / Iridescente.</p>
+        <p>Una distribución Linux Live personalizada de 32 bits, pensada para equipos de recursos limitados y con una estética Tornasol / Iridescente.</p>
         <div class="buttons">
             <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso" class="btn btn-primary">Descargar ISO (i386)</a>
-            <a href="https://github.com/pedrootiliosalvador-source/leviatan-so" class="btn btn-secondary">Código y proyecto</a>
+            <a href="https://github.com/pedrootiliosalvador-source/leviatan-so" class="btn btn-secondary">Ver el proyecto en GitHub</a>
         </div>
     </header>
 
@@ -90,30 +91,44 @@
         <div class="grid">
             <section class="card">
                 <h2>Base Debian</h2>
-                <p>Basado en Debian 12 Bookworm, con arquitectura i386 para hardware de 32 bits y máquinas virtuales compatibles.</p>
+                <p>Basado en Debian 12 Bookworm, con arquitectura i386 para equipos de 32 bits y máquinas virtuales compatibles.</p>
             </section>
             <section class="card">
                 <h2>Escritorio ligero</h2>
-                <p>Openbox, tint2 y pcmanfm ofrecen un entorno sencillo, pensado para funcionar en equipos con recursos limitados.</p>
+                <p>Openbox, tint2 y pcmanfm forman un entorno de escritorio sencillo y de bajo consumo de recursos.</p>
             </section>
             <section class="card">
-                <h2>Estilo Leviatán</h2>
-                <p>Tema Leviatan-Tornasol, fondo personalizado y protector de pantalla Leviatán.</p>
+                <h2>Personalidad propia</h2>
+                <p>Incluye el tema Leviatan-Tornasol, fondo personalizado y el protector de pantalla Leviatán con xscreensaver como respaldo.</p>
             </section>
         </div>
 
+        <section class="info-box" aria-labelledby="about-heading">
+            <h2 id="about-heading">Acerca del sistema</h2>
+            <p>Leviatán OS es una distribución Live personalizada que arranca desde una imagen ISO híbrida. El sistema de archivos raíz se distribuye comprimido en SquashFS con xz.</p>
+            <p><strong>Entorno:</strong> Openbox · tint2 · pcmanfm<br>
+               <strong>Arranque:</strong> ISOLINUX · <strong>Compresión:</strong> SquashFS / xz</p>
+        </section>
+
         <section id="descarga" class="info-box" aria-labelledby="release-heading">
-            <h2 id="release-heading">Leviatán OS i386 v1.0</h2>
+            <h2 id="release-heading">Descarga Leviatán OS i386 v1.0</h2>
             <p><strong>Nombre clave:</strong> <code>POSM_LEVIATAN</code> &nbsp;|&nbsp; <strong>Arquitectura:</strong> <code>i386 (32 bits)</code> &nbsp;|&nbsp; <strong>Base:</strong> <code>Debian 12 Bookworm</code></p>
-            <p>Descarga la imagen ISO (462 MiB) y el archivo de suma SHA-256 desde GitHub Releases. Verifica la descarga antes de grabarla o arrancar:</p>
-            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso.sha256">Descargar archivo SHA-256</a></p>
+            <p>Esta versión está publicada como <strong>pre-release</strong>; pruébala y confirma que tu equipo es compatible antes de usarla. La imagen ISO ocupa aproximadamente 462 MiB.</p>
+            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso">Descargar leviatan-i386.iso</a></p>
+            <p>También puedes descargar el <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/download/v1.0/leviatan-i386.iso.sha256">archivo de suma SHA-256</a>. Guarda ambos archivos en la misma carpeta y verifica la ISO antes de grabarla o arrancar:</p>
             <p><code>sha256sum -c leviatan-i386.iso.sha256</code></p>
-            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/tag/v1.0">Ver notas y archivos del lanzamiento</a></p>
+            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so/releases/tag/v1.0">Notas y todos los archivos del lanzamiento</a></p>
+        </section>
+
+        <section class="info-box" aria-labelledby="community-heading">
+            <h2 id="community-heading">Proyecto y colaboración</h2>
+            <p>Leviatán OS es un proyecto de Pedro Otilio Salvador Méndez. Consulta el código y la documentación, o comparte sugerencias y reportes en GitHub.</p>
+            <p><a href="https://github.com/pedrootiliosalvador-source/leviatan-so">Repositorio del proyecto</a> · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so/issues">Sugerencias y reportes</a></p>
         </section>
     </main>
 
     <footer>
-        Desarrollado por Pedro Otilio Salvador Méndez · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so">GitHub del proyecto</a>
+        Leviatán OS · Proyecto de Pedro Otilio Salvador Méndez · <a href="https://github.com/pedrootiliosalvador-source/leviatan-so">GitHub</a>
     </footer>
 </body>
 </html>
