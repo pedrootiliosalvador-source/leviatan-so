@@ -1,6 +1,6 @@
 # IA Leviatán OS (i386)
 
-Distribución Linux Live personalizada de 32 bits (**i386**) basada en **Debian 12 (Bookworm)**, optimizada para equipos de recursos limitados y con estética **Tornasol / Iridescente** (**Openbox + tint2 + pcmanfm**).
+Distribución Linux Live personalizada de 32 bits (**i386**), optimizada para equipos de recursos limitados y con estética **Tornasol / Iridescente** (**Openbox + tint2 + pcmanfm**).
 
 Creada por **Pedro Otilio Salvador Méndez**. La página del proyecto está disponible en [español](https://pedrootiliosalvador-source.github.io/leviatan-so/) y [English](https://pedrootiliosalvador-source.github.io/leviatan-so/index.en.html).
 
