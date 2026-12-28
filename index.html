@@ -77,6 +77,27 @@
         }
         .card h2 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.2rem; }
         .card p { color: var(--muted); font-size: 0.95rem; }
+        .visual-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+        .visual-card {
+            background: var(--card);
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .visual-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+        .visual-card div { padding: 1.5rem; }
+        .visual-card h2 { color: var(--accent); font-size: 1.2rem; margin-bottom: 0.5rem; }
+        .visual-card p { color: var(--muted); }
         .info-box {
             margin-top: 3rem;
             background: var(--card);
@@ -122,6 +143,23 @@
             <section class="card">
                 <h2>Personalidad propia</h2>
                 <p>Incluye el tema Leviatan-Tornasol, fondo personalizado y el protector de pantalla Leviatán con xscreensaver como respaldo.</p>
+            </section>
+        </div>
+
+        <div class="visual-grid" aria-label="Arte de Leviatán OS">
+            <section class="visual-card">
+                <img src="assets/leviatan-ai-hero.jpeg" alt="Leviatán OS con una interfaz abstracta azul e iridiscente">
+                <div>
+                    <h2>Una identidad visual propia</h2>
+                    <p>El estilo tornasol de Leviatán OS combina tecnología, agua y una estética futurista.</p>
+                </div>
+            </section>
+            <section class="visual-card">
+                <img src="assets/leviatan-ai-chip.jpg" alt="Dragón tecnológico rodeado de circuitos e inteligencia artificial">
+                <div>
+                    <h2>Potencia con inteligencia</h2>
+                    <p>Una imagen que representa la integración de hardware, redes, inteligencia artificial y software libre.</p>
+                </div>
             </section>
         </div>
 
